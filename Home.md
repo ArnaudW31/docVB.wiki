@@ -1,7 +1,7 @@
 Documentation du logiciel Oracle VirtualBox
 ==========
 
-![](./logoVB.png "")
+![](https://upload.wikimedia.org/wikipedia/commons/d/d5/Virtualbox_logo.png?20150209215936 "")
 
 ## Introduction
 
